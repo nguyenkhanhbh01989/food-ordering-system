@@ -12,3 +12,9 @@ try {
     echo "Kết nối thất bại: " . $e->getMessage();
 }
 ?>
+
+<!-- $host = 'localhost';        // Máy chủ MySQL (localhost vì dùng XAMPP)
+$dbname = 'ebudyeirhosting_bteaidvn'; // Tên cơ sở dữ liệu
+$username = 'ebudyeirhosting_bteaidvn';         // Tên người dùng MySQL mặc định trong XAMPP
+$password = 'NguyenKhanh132!';         
+ -->
